@@ -1,4 +1,4 @@
 - 👋 Hi, I’m Noah Rodriguez
-- 👀 I’m interested in web development
+- 👀 I’m interested in web development and application security
 - 🌱 I’m currently learning new technologies
 - 📫 noaherodriguez18@gmail.com
